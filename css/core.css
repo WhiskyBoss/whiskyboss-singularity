@@ -1,0 +1,32 @@
+/* WhiskyBoss Singularity core. Copyright (c) WhiskyBoss. All Rights Reserved.
+   Fingerprint: WHISKYBOSS-SINGULARITY-1005-D14D9227D38A1CE0 */
+:root{--bg:#070812;--surface:#101024;--surface2:#171733;--border:#2c2c55;--text:#eceaff;--muted:#9a97c7;--accent:#ffb340;--accent2:#6ee7ff;--radius:14px;--font:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans TC",sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:var(--font)}
+a{color:var(--accent2)}button{font-family:inherit;cursor:pointer}
+.sing-wrap{max-width:1240px;margin:0 auto;padding:1.2rem 1rem 3rem}
+.sing-hero{text-align:center;padding:2.2rem 1rem 1.2rem}
+.sing-hero h1{font-size:clamp(2rem,6vw,3.6rem);margin:.2rem 0;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sing-hero p{color:var(--muted);max-width:760px;margin:.4rem auto}
+.sing-nav{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin:1rem 0}
+.sing-nav button,.sing-btn{background:var(--surface2);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:.45rem 1rem}
+.sing-nav button:hover,.sing-btn:hover{border-color:var(--accent)}
+.sing-btn-primary{background:var(--accent);color:#1a1200;border-color:var(--accent);font-weight:700}
+.sing-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));margin-top:1rem}
+.sing-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.1rem;min-width:0;overflow:hidden}
+.sing-card h3{margin:.3rem 0}.sing-card p{color:var(--muted);font-size:.92rem}
+.sing-icon{font-size:2rem}
+.sing-stat-grid{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin:1rem 0}
+.sing-stat{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:.85rem 1rem;min-width:0;overflow:hidden}
+.sing-stat-value{font-size:clamp(1rem,4.2vw,1.65rem);line-height:1.1;color:var(--accent);overflow-wrap:anywhere;word-break:break-word}
+.sing-stat-label{text-transform:uppercase;letter-spacing:.09em;font-size:.74rem;color:var(--muted);margin-top:.25rem;overflow-wrap:anywhere}
+.sing-stage{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.2rem;min-height:420px;min-width:0;overflow:auto}
+.sing-stage h2{margin-top:0}
+.sing-mono{font-family:var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
+textarea,input,select{background:#0a0a1c;color:var(--text);border:1px solid var(--border);border-radius:8px;padding:.5rem;font-family:inherit;max-width:100%}
+canvas{max-width:100%;background:#0a0a1c;border-radius:8px}
+table{border-collapse:collapse;max-width:100%}td,th{border:1px solid var(--border);padding:.35rem .6rem;overflow-wrap:anywhere}
+.sing-footer{text-align:center;color:var(--muted);padding:2rem 1rem;font-size:.88rem}
+.sing-chip{display:inline-block;border:1px solid var(--border);border-radius:999px;padding:.15rem .6rem;margin:.15rem;font-size:.82rem;color:var(--muted)}
+.sing-row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin:.6rem 0}
+.sing-progress{height:10px;background:#0a0a1c;border-radius:999px;overflow:hidden}.sing-progress>i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+@media(max-width:640px){.sing-grid{grid-template-columns:1fr}.sing-stage{padding:.8rem}}
