@@ -1,0 +1,27 @@
+/* Copyright (c) WhiskyBoss. All Rights Reserved. WHISKYBOSS-SINGULARITY-1005 simulated catalog. */
+(function(g){var R=g.__SING_DATA_ML__||(g.__SING_DATA_ML__={});R.clusters=(R.clusters||[]).concat([
+[0, "whisky", ["cask", "malt", "peat", "oak", "dram", "sherry", "bourbon", "barley", "still", "cooperage"]],
+[1, "sky", ["star", "planet", "comet", "orbit", "nebula", "galaxy", "telescope", "eclipse", "lunar", "solar"]],
+[2, "sea", ["tide", "harbour", "sail", "wave", "coral", "anchor", "current", "shore", "lighthouse"]],
+[3, "land", ["mountain", "valley", "forest", "river", "meadow", "summit", "glacier", "canyon", "desert"]],
+[4, "food", ["bread", "cheese", "honey", "apple", "spice", "broth", "cake", "herb", "butter"]],
+[5, "music", ["melody", "rhythm", "chord", "tempo", "violin", "piano", "drum", "harmony", "song"]],
+[6, "science", ["atom", "molecule", "energy", "quantum", "particle", "experiment", "theory", "data", "model"]],
+[7, "craft", ["timber", "copper", "marble", "glass", "leather", "paper", "ink", "brush", "kiln"]],
+[8, "travel", ["journey", "map", "compass", "road", "bridge", "train", "harbour", "passport", "trail"]],
+[9, "mind", ["memory", "dream", "reason", "emotion", "idea", "language", "story", "thought", "belief"]],
+[10, "body", ["heart", "muscle", "breath", "bone", "nerve", "blood", "skin", "joint", "pulse"]],
+[11, "weather", ["rain", "storm", "wind", "cloud", "frost", "thunder", "snow", "mist", "rainbow"]],
+[12, "garden", ["seed", "leaf", "flower", "root", "soil", "bloom", "herb", "vine", "orchard"]],
+[13, "machine", ["engine", "gear", "motor", "circuit", "sensor", "robot", "wheel", "piston", "valve"]],
+[14, "art", ["canvas", "pigment", "portrait", "sculpture", "colour", "sketch", "gallery", "fresco"]],
+[15, "time", ["clock", "calendar", "season", "dawn", "dusk", "century", "moment", "history", "future"]],
+[16, "animal", ["falcon", "wolf", "bee", "horse", "whale", "fox", "owl", "bear", "deer"]],
+[17, "stone", ["granite", "quartz", "marble", "slate", "crystal", "pebble", "cliff", "cave"]],
+[18, "light", ["lamp", "candle", "prism", "shadow", "glow", "beam", "lantern", "mirror"]],
+[19, "water", ["river", "lake", "stream", "pond", "waterfall", "spring", "glacier", "rain"]],
+[20, "fire", ["ember", "flame", "smoke", "ash", "hearth", "furnace", "spark", "coal"]],
+[21, "book", ["page", "chapter", "author", "library", "manuscript", "verse", "novel", "archive"]],
+[22, "city", ["street", "market", "tower", "plaza", "bridge", "museum", "station", "harbour"]],
+[23, "sport", ["race", "climb", "sprint", "medal", "track", "summit", "route", "pace"]]
+]);})(typeof window!=='undefined'?window:globalThis);
